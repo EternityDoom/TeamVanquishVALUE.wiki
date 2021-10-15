@@ -1,5 +1,5 @@
 # Week 1
-## Wednesday 10/14/2021
+## Thursday 10/14/2021
 ### Daniel Ferraro
 Yesterday - Worked on Exercise 2 as an HTML refresher.
 Today - Planning to add CSS and JS.
