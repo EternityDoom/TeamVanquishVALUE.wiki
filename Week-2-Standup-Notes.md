@@ -26,3 +26,31 @@
 * Roadblocks - Potential Lightning component errors.
 ### Lane Masterson
 * Wasn't here today. No notes.
+
+## Tuesday 10/19/2021
+### Daniel Ferraro
+* Yesterday - Got a Trailhead badge done and Project 0 uploaded to GitHub. Finished assessments.
+* Today - More Trailhead badges, more polish on project 0.
+* Roadblocks - Bugs may slow things down.
+### David Gilbert
+* Yesterday - Got Project 0 on GitHub, solved remaining problems during one-on-one, did more Trailhead badges.
+* Today - More Salesforce research.
+* Roadblocks - None forseen. Already over the biggest roadblock.
+### Emmanuel Edamwen
+* Yesterday - Set up the Project 0 website and learned more about Lightning components.
+* Today - Try to finish Project 0, work on Trailhead badges.
+* Roadblocks - Still haven't gotten GitHub working, some Lightning components still unknown.
+### Jason Schley
+* Yesterday - Assessments, upgraded Project 0 graphics and did Trailhead badges.
+* Today - Work more on learning Lightning components from Trailhead, add them to Project 0 when possible.
+* Roadblocks - Debugging new code.
+### Jumel Ahmed
+* Yesterday - Quizzes finished.
+* Today - Work more on Lightning components and getting Project 0 on GitHub.
+* Roadblocks - Time constraints.
+### Kale Moore
+* Yesterday - Finished Project 0 and the quizzes.
+* Today - Polish up the Project 0 website, do some Trailhead badges.
+* Roadblocks - Time constraints, maybe?
+### Lane Masterson
+* Wasn't here today. No notes.
