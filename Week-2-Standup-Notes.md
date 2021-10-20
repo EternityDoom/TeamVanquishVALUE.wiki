@@ -24,8 +24,6 @@
 * Yesterday - Finished the foundation for Project 0, researched Lightning components.
 * Today - Quizzes, get the rest of Project 0 done.
 * Roadblocks - Potential Lightning component errors.
-### Lane Masterson
-* Wasn't here today. No notes.
 
 ## Tuesday 10/19/2021
 ### Daniel Ferraro
@@ -52,8 +50,7 @@
 * Yesterday - Finished Project 0 and the quizzes.
 * Today - Polish up the Project 0 website, do some Trailhead badges.
 * Roadblocks - Time constraints, maybe?
-### Lane Masterson
-* Wasn't here today. No notes.
+
 ## Wednesday 10/20/2021
 ### Daniel Ferraro
 * Yesterday - Got Trailhead badges done, also Salesforce exercises.
@@ -79,5 +76,3 @@
 * Yesterday - Completed the 6 Salesforce exercises we got yesterday.
 * Today - Work on more Salesforce exercises, and also Project 0-2 if there's time.
 * Roadblocks - Time constraints.
-### Lane Masterson
-* Wasn't here today. No notes.
