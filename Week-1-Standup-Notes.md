@@ -24,10 +24,6 @@ Roadblocks - None.
 Yesterday - Studied GitBash commands, brainstormed for Project 0.
 Today - Plan to work on Trailhead badges.
 Roadblocks - Time constraints.
-### Lane Masterson
-Yesterday - Set up Github and Trello
-Today - Project setup, learning about Lightning components.
-Roadblocks - Maybe difficulty using Lightning?
 
 ## Friday 10/15/2021
 ### Daniel Ferraro
@@ -54,5 +50,3 @@ Roadblocks - Many, since programming is new.
 Yesterday - Decided to do a fictional mobile game company website for Project 0, worked on trailhead badges.
 Today - Create the foundation of Project 0's website.
 Roadblocks - Node.js might cause errors. Make time to debug.
-### Lane Masterson
-We couldn't get in touch with Lane today. No notes.
