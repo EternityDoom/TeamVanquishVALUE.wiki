@@ -54,3 +54,30 @@
 * Roadblocks - Time constraints, maybe?
 ### Lane Masterson
 * Wasn't here today. No notes.
+## Wednesday 10/20/2021
+### Daniel Ferraro
+* Yesterday - Got Trailhead badges done, also Salesforce exercises.
+* Today - More trailhead badges, Javascript, class material.
+* Roadblocks - None forseen.
+### David Gilbert
+* Yesterday - Got lots of Salesforce Trailhead badges done, worked on Salesforce exercises.
+* Today - Get caught up on Salesforce exercises, learn what was missed due to power outage.
+* Roadblocks - Power outages prevent computer use.
+### Emmanuel Edamwen
+* Yesterday - Not much, but got some Trailhead badges and Salesforce exercises done.
+* Today - More Trailhead badges, finish Project 0 if possible.
+* Roadblocks - It's hard to remember all this new content.
+### Jason Schley
+* Yesterday - Trailhead badges and Salesforce exercises.
+* Today - More Trailhead badges, more Salesforce exercises.
+* Roadblocks - Instructions can be hard to find.
+### Jumel Ahmed
+* Yesterday - Nothing, due to power outages. Managed to watch recording after it came back.
+* Today - Trailhead badges, if possible.
+* Roadblocks - Construction is cutting out power city-wide.
+### Kale Moore
+* Yesterday - Completed the 6 Salesforce exercises we got yesterday.
+* Today - Work on more Salesforce exercises, and also Project 0-2 if there's time.
+* Roadblocks - Time constraints.
+### Lane Masterson
+* Wasn't here today. No notes.
