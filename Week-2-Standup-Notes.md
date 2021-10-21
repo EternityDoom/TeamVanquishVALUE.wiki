@@ -76,3 +76,29 @@
 * Yesterday - Completed the 6 Salesforce exercises we got yesterday.
 * Today - Work on more Salesforce exercises, and also Project 0-2 if there's time.
 * Roadblocks - Time constraints.
+
+## Thursday 10/21/2021
+### Daniel Ferraro
+* Yesterday - Got another Trailhead badge done, some JavaScript practice, and more Salesforce exercises.
+* Today - More of the same.
+* Roadblocks - As long as Salesforce doesn't have any glitches, none.
+### David Gilbert
+* Yesterday - Worked on Trailhead badges, got further ahead on Salesforce exercises.
+* Today - Learn more about Project 0-2, more Salesforce and Trailhead as possible
+* Roadblocks - Time constraints, the power might cut out.
+### Emmanuel Edamwen
+* Yesterday - Got caught up on the Salesforce exercises, did another few Trailhead badges.
+* Today - Work on Project 0-2 as much as possible.
+* Roadblocks - Project 0 requirements are hard to understand.
+### Jason Schley
+* Yesterday - Kept up with the Salesforce exercises, finished a Trailhead badge. Studied draw.io.
+* Today - Finish a draw.io chart for Project 0-2, more Salesforce exercises.
+* Roadblocks - Project 0-2 might get stuck.
+### Jumel Ahmed
+* Yesterday - Salesforce exercises (got caught up.)
+* Today - More Trailhead badges.
+* Roadblocks - Time constraints.
+### Kale Moore
+* Yesterday - Got more Salesforce exercises done, researched ERD.
+* Today - Make a more readable set of requirements for Project 0-2, more Salesforce.
+* Roadblocks - Time constraints.
