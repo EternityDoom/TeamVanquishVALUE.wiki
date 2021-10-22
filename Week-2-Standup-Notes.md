@@ -84,7 +84,7 @@
 * Roadblocks - As long as Salesforce doesn't have any glitches, none.
 ### David Gilbert
 * Yesterday - Worked on Trailhead badges, got further ahead on Salesforce exercises.
-* Today - Learn more about Project 0-2, more Salesforce and Trailhead as possible
+* Today - Learn more about Project 0-2, more Salesforce and Trailhead as possible.
 * Roadblocks - Time constraints, the power might cut out.
 ### Emmanuel Edamwen
 * Yesterday - Got caught up on the Salesforce exercises, did another few Trailhead badges.
@@ -102,3 +102,27 @@
 * Yesterday - Got more Salesforce exercises done, researched ERD.
 * Today - Make a more readable set of requirements for Project 0-2, more Salesforce.
 * Roadblocks - Time constraints.
+
+## Friday 10/22/2021
+### Daniel Ferraro
+* Yesterday - Got 3 Trailhead badges done, more Salesforce exercises.
+* Today - More class Salesforce exercises, work on Project 0-2.
+* Roadblocks - Time constraints. The weekend's busy.
+### David Gilbert
+* Yesterday - Reviewed student guide and did more Salesforce exercises.
+* Today - Work on Project 0-2.
+* Roadblocks - Salesforce isn't being cooperative.
+### Emmanuel Edamwen
+* Yesterday - Reviewed declarative programming, worked on Trailhead badges.
+* Today - Work more on Project 0-2.
+* Roadblocks - Procrastination, meeting all the Project 0-2 requirements.
+### Jason Schley
+* Yesterday - Class assignments, Trailhead badges.
+* Today - More Trailhead badges, Project 0-2.
+* Roadblocks - Computer crashes. Weather might take out the internet.
+### Jumel Ahmed
+Absent. No notes.
+### Kale Moore
+* Yesterday - Salesforce exercises, wrote up a clearer set of requirements for Project 0-2 and started its ERD.
+* Today - Finish the ERD, more Salesforce exercises.
+* Roadblocks - Time constraints, especially during the weekend.
