@@ -16,8 +16,6 @@
 * Yesterday - Finished off relevant Trailhead badges, made a new Playground to work on Project 0-2.
 * Today - Quizzes, set up and record Project 0-2.
 * Roadblocks - Recording is new, might get mixed up.
-### Jumel Ahmed
-* Absent. No notes.
 ### Kale Moore
 * Yesterday - Salesforce exercises, made the ERD for Project 0-2.
 * Today - Weekly quizzes, finish Project 0-2.
