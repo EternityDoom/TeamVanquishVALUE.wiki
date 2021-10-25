@@ -121,7 +121,7 @@
 * Today - More Trailhead badges, Project 0-2.
 * Roadblocks - Computer crashes. Weather might take out the internet.
 ### Jumel Ahmed
-Absent. No notes.
+Dropped out at this point.
 ### Kale Moore
 * Yesterday - Salesforce exercises, wrote up a clearer set of requirements for Project 0-2 and started its ERD.
 * Today - Finish the ERD, more Salesforce exercises.
