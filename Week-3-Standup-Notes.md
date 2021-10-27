@@ -42,3 +42,25 @@
 * Yesterday - Made lots of progress on Project 0-2, but didn't quite finish it.
 * Today - Finish Project 0-2, if at all possible.
 * Roadblocks - Lightning app builder. Had trouble with it before, hopefully won't have more.
+
+## Wednesday 10/27/2021
+### Daniel Ferraro
+* Yesterday - Salesforce exercises, especially validation rules.
+* Today - More of the above, work on Project 0-3. Maybe some Trailhead badges.
+* Roadblocks - Distractions. The weather might take out the power.
+### David Gilbert
+* Yesterday - Reviewed exercise guide to try and retain more info, explored Salesforce.
+* Today - Focus on Force certification prep.
+* Roadblocks - Information retention. When it comes fast, it doesn't stay long.
+### Emmanuel Edamwen
+* Yesterday - Made progress on Salesforce exercises.
+* Today - Practice tests from Focus on Force.
+* Roadblocks - Time balance. There's a lot going on besides the upcoming tests.
+### Jason Schley
+* Yesterday - Set up Kanban board properly, added more validation rules.
+* Today - Trailhead badges and class work, transferring over validation rules.
+* Roadblocks - Home power malfunctions.
+### Kale Moore
+* Yesterday - Worked more on Project 0-2, got Salesforce exercises done.
+* Today - Ideally finish Project 0-2, more Salesforce exercises, Focus on Force test prep.
+* Roadblocks - Time constraints, as usual. Life is busy like that.
