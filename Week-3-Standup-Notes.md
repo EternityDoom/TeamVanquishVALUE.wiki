@@ -64,3 +64,25 @@
 * Yesterday - Worked more on Project 0-2, got Salesforce exercises done.
 * Today - Ideally finish Project 0-2, more Salesforce exercises, Focus on Force test prep.
 * Roadblocks - Time constraints, as usual. Life is busy like that.
+
+## Thursday 10/28/2021
+### Daniel Ferraro
+* Yesterday - Class material, planning for Project 0-3.
+* Today - More of the same, hopefully get started on Project 0-3's actual work.
+* Roadblocks - Distractions, limited time.
+### David Gilbert
+* Yesterday - Focus on Force setup 1 video, more Trailhead badges.
+* Today - Review the slide decks we've been looking at, work on Project 0-3 and Focus on Force.
+* Roadblocks - Limited study time, especially for the exam.
+### Emmanuel Edamwen
+* Yesterday - Focus on Force practice test.
+* Today - Work on Project 0-3's org.
+* Roadblocks - Balancing exam prep and Project 0-3.
+### Jason Schley
+* Yesterday - Trailhead badges (which had a weird glitch,) more Salesforce exercises.
+* Today - Project 0-3.
+* Roadblocks - Glitches and distractions.
+### Kale Moore
+* Yesterday - Got ahead on Salesforce exercises, finished up Project 0-2.
+* Today - More Salesforce exercises, start Project 0-3.
+* Roadblocks - As usual, time constraints.
