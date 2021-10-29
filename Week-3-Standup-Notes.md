@@ -86,3 +86,25 @@
 * Yesterday - Got ahead on Salesforce exercises, finished up Project 0-2.
 * Today - More Salesforce exercises, start Project 0-3.
 * Roadblocks - As usual, time constraints.
+
+## Friday 10/29/2021
+### Daniel Ferraro
+* Yesterday - Kept up with Salesforce exercises.
+* Today - Get caught up on earlier exercises, work more on Trailhead and Project 0-3.
+* Roadblocks - Time and distractions.
+### David Gilbert
+* Yesterday - Figured out Flows, kept up with the Salesforce exercises. Worked on Trailhead, but had a weird error.
+* Today - Prep for Administrator exam, work on Project 0-3.
+* Roadblocks - Time constraints, especially a commitment on Sunday.
+### Emmanuel Edamwen
+* Yesterday - Studied Trailhead badges, reviewed Salesforce exercises.
+* Today - Complete Project 0-3, especially the Kanban board.
+* Roadblocks - Time balance.
+### Jason Schley
+* Yesterday - Trailhead badges and Salesforce exercises. Delayed by a computer crash.
+* Today - Work on Project 0-3.
+* Roadblocks - Distractions and time constraints.
+### Kale Moore
+* Yesterday - Salesforce exercises and Project 0-3 prep work.
+* Today - Get started on Project 0-3 in earnest.
+* Roadblocks - Time constraints, though they shouldn't be as bad as last weekend.
