@@ -42,3 +42,25 @@
 * Yesterday - Quizzes, got Project 0-3 finished.
 * Today - Patch up Project 0-2 and do other prep for tomorrow's Project 0 presentation.
 * Roadblocks - Insomnia from last night. I don't know how well I'll be able to focus.
+
+## Thursday 11/4/2021
+### Daniel Ferraro
+* Yesterday - Presentation (and preparation for it,) kept up with class material.
+* Today - Keep working on class material, fit in Trailhead badges where possible.
+* Roadblocks - Distractions.
+### David Gilbert
+* Yesterday - Worked with Salesforce Apex.
+* Today - Prep for Administrator exam.
+* Roadblocks - Technical difficulties, like yesterday's power outage.
+### Emmanuel Edamwen
+* Yesterday - Worked on problems with Project 0, studied more for Administrator exam.
+* Today - Practice Apex Trailhead badges, do an Administrator practice exam.
+* Roadblocks - Time balance.
+### Jason Schley
+* Yesterday - Setting up and doing presentation, focusing on class materials and Apex Trailhead badges.
+* Today - Check Certification study guide and do Trailhead badges.
+* Roadblocks - Too many bookmarks to tell for sure which website is the right one to study on.
+### Kale Moore
+* Yesterday - Presented Project 0, worked on Apex Trailhead badges.
+* Today - Prep for Administrator exam.
+* Roadblocks - None foreseen.
