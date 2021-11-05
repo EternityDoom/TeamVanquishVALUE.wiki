@@ -64,3 +64,21 @@
 * Yesterday - Presented Project 0, worked on Apex Trailhead badges.
 * Today - Prep for Administrator exam.
 * Roadblocks - None foreseen.
+
+## Friday 11/5/2021
+### Daniel Ferraro
+* Yesterday - Paid attention to class material, especially Apex.
+* Today - Work on Trailhead badges for Apex.
+* Roadblocks - Distractions, and weekend time constraints.
+### Emmanuel Edamwen
+* Yesterday - Practiced Apex, which felt nicer than the Declarative programming.
+* Today - Do the first Practice Administrator exam.
+* Roadblocks - Balancing time between studying for the exam and learning the new material.
+### Jason Schley
+* Yesterday - Keeping up with class and Trailhead badges.
+* Today - Finish off the trailhead badges, get started on Project 1.
+* Roadblocks - Not understanding Project 1.
+### Kale Moore
+* Yesterday - Kept up with class material, prepped for Administrator exam.
+* Today - Do the first Practice Administrator exam.
+* Roadblocks - Time constraints, although I can reschedule my exam to make more.
