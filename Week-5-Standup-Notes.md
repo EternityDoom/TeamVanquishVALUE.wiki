@@ -16,3 +16,21 @@
 * Yesterday - Studied for Admin Exam, prepared for 1-on-1s.
 * Today - Focus on studying, start on Project 1 if possible.
 * Roadblocks - Figure out how Apex triggers work.
+
+## Tuesday 11/9/2021
+### Daniel Ferraro
+* Yesterday - Did another Apex Trailhead badge, finished Quizzes.
+* Today - Work on the Coding challenge.
+* Roadblocks - Limited understanding of Apex and SOQL.
+### Jason Schley
+* Yesterday - All the Quizzes (the whiteboard one was the most trouble.)
+* Today - Class work, study for Administrator exam.
+* Roadblocks - Mental exhaustion. There's a lot to keep track of.
+### Kale Moore
+* Yesterday - Rescheduled Administrator exam to Friday, Quizzes, Practice exam.
+* Today - Coding Challenge, more Admin exam study.
+* Roadblocks - Testing the code for the coding challenge will be tricky.
+### Shayan Parvizi
+* Yesterday - Worked on the Coding challenge, but had some trouble with it.
+* Today - Fix bugs, get more comfortable with Apex code.
+* Roadblocks - None foreseen, but might need to review some exercises.
