@@ -34,3 +34,21 @@
 * Yesterday - Worked on the Coding challenge, but had some trouble with it.
 * Today - Fix bugs, get more comfortable with Apex code.
 * Roadblocks - None foreseen, but might need to review some exercises.
+
+## Wednesday 11/10/2021
+### Daniel Ferraro
+* Yesterday - Finished Coding Challenge, studied class material.
+* Today - Follow class material, study for exam, maybe do a Trailhead badge afterwards.
+* Roadblocks - Distractions.
+### Jason Schley
+* Yesterday - Class content, coding challenge, and a Trailhead badge.
+* Today - More class content, Trailhead badges as time allows.
+* Roadblocks - Git command line was troublesome earlier, might still be.
+### Kale Moore
+* Yesterday - Completed the Coding Challenge, studied more for the Administrator exam.
+* Today - Keep studying, ideally do another practice exam.
+* Roadblocks - Time constraints.
+### Shayan Parvizi
+* Yesterday - Finished Coding Challenge, uploaded using GitHub desktop since command line didn't work.
+* Today - Study for Admin exam (which is tomorrow,) do another practice test if possible.
+* Roadblocks - Finding time for classwork around the exam prep.
