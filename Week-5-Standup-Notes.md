@@ -52,3 +52,21 @@
 * Yesterday - Finished Coding Challenge, uploaded using GitHub desktop since command line didn't work.
 * Today - Study for Admin exam (which is tomorrow,) do another practice test if possible.
 * Roadblocks - Finding time for classwork around the exam prep.
+
+## Thursday 11/11/2021
+### Daniel Ferraro
+* Yesterday - Reviewed the Administrator exam material, kept up in class.
+* Today - Keep up in class, do more review as time permits.
+* Roadblocks - Distractions.
+### Jason Schley
+* Yesterday - Kept up in class, worked on Trailhead badges. Solved a GitHub issue.
+* Today - Keep up in class.
+* Roadblocks - Bugs, especially ones that keep repeating.
+### Kale Moore
+* Yesterday - Studied more for the Administrator exam.
+* Today - Do another practice exam, study anything I'm still having trouble with.
+* Roadblocks - Time constraints.
+### Shayan Parvizi
+* Yesterday - Studied for today's Administrator exam.
+* Today - Take the exam, do Trailhead badges where possible.
+* Roadblocks - Trying to catch up on yesterday's material will be hard.
