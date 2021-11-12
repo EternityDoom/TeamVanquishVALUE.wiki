@@ -70,3 +70,21 @@
 * Yesterday - Studied for today's Administrator exam.
 * Today - Take the exam, do Trailhead badges where possible.
 * Roadblocks - Trying to catch up on yesterday's material will be hard.
+
+## Friday 11/12/2021
+### Daniel Ferraro
+* Yesterday - Kept up with class material, Looked over available trailhead badges to help me with Project 1.
+* Today - Keep up with class material, continue review for Admin exam.
+* Roadblocks - Potential distractions and weekend time constraints.
+### Jason Schley
+* Yesterday - Classwork, Trailhead badges (although console commands aren't working right.)
+* Today - Keep up in class, work more on Trailhead badges.
+* Roadblocks - Ongoing console command bugs.
+### Kale Moore
+* Yesterday - Studied for Admin exam, took one last Practice exam.
+* Today - Last minute studying, take the Admin exam, get started on Project 1.
+* Roadblocks - Getting caught up on class material. I've been putting it to the side in favor of studying.
+### Shayan Parvizi
+* Yesterday - Started Trailhead badges for SFDX and Lightning Web Components.
+* Today - Finish the badges, get started on Project 1.
+* Roadblocks - Experience cloud.
