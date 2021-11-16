@@ -16,3 +16,21 @@
 * Yesterday - Did Trailhead badges, went over Experience cloud and tried to get started on Experience cloud.
 * Today - Study more, try to get Project 1 started.
 * Roadblocks - Using SFDX to start the project could be tricky.
+
+## Tuesday 11/16/2021
+### Daniel Ferraro
+* Yesterday - Studied like crazy for the Admin exam, Quiz, 1-on-1 recording.
+* Today - Review last week's material, keep studying, work on Project 1.
+* Roadblocks - The usual distractions.
+### Jason Schley
+* Yesterday - Quiz, 1-on-1 recording, got stuck with a VS Code bug for a while.
+* Today - Work on Project 1.
+* Roadblocks - Possible glitches.
+### Kale Moore
+* Yesterday - Quiz, 1-on-1 recording, did some Trailhead badges about making Experience cloud sites.
+* Today - Create an Experience cloud site and start filling it in with Project 1's requirements.
+* Roadblocks - Time constraints.
+### Shayan Parvizi
+* Yesterday - 1-on-1 recording, worked on some Trailhead badges and videos for Project 1. Made an Experience cloud site from a template.
+* Today - Add features to the site and make them work.
+* Roadblocks - Understanding the requirements, and getting LWCs onto the org.
