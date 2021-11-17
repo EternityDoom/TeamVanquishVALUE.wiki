@@ -34,3 +34,21 @@
 * Yesterday - 1-on-1 recording, worked on some Trailhead badges and videos for Project 1. Made an Experience cloud site from a template.
 * Today - Add features to the site and make them work.
 * Roadblocks - Understanding the requirements, and getting LWCs onto the org.
+
+## Wednesday 11/17/2021
+### Daniel Ferraro
+* Yesterday - Reviewed SFDX and LWCs. Started Project 1. Started coding challenge.
+* Today - Finish coding challenge, work on Project 1.
+* Roadblocks - Distractions, time constraints.
+### Jason Schley
+* Yesterday - Worked on Project 1, got the webpage set up.
+* Today - Figure out how to download the webpage so its code can be submitted.
+* Roadblocks - Getting the information needed from Trailhead.
+### Kale Moore
+* Yesterday - Worked on Project 1, downloaded the repo for the coding challenge.
+* Today - Complete the coding challenge, work more on Project 1 if there's time.
+* Roadblocks - Time constraints. I don't know how big the coding challenge is.
+### Shayan Parvizi
+* Yesterday - Did a Trailhead badge, got some LWCs working for Project 1.
+* Today - Finish the other LWCs, do more Trailhead badges.
+* Roadblocks - Figuring out how to put the Experience cloud site together.
