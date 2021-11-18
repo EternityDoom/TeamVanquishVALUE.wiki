@@ -52,3 +52,21 @@
 * Yesterday - Did a Trailhead badge, got some LWCs working for Project 1.
 * Today - Finish the other LWCs, do more Trailhead badges.
 * Roadblocks - Figuring out how to put the Experience cloud site together.
+
+## Thursday 11/18/2021
+### Daniel Ferraro
+* Yesterday - Not too much, but worked on a Trailhead badge to help learn about Experience cloud.
+* Today - Finish that badge, do the Admin exam, work more on Project 1.
+* Roadblocks - Distractions, not knowing enough about Experience cloud.
+### Jason Schley
+* Yesterday - Got the coding challenge done, although had trouble testing it. Studied and worked on Project 1.
+* Today - Work more on Project 1.
+* Roadblocks - Time constraints. Had earthquakes yesterday, there might be more.
+### Kale Moore
+* Yesterday - Did the coding challenge, worked on Project 1.
+* Today - Get as much of Project 1 done as possible.
+* Roadblocks - Time constraints.
+### Shayan Parvizi
+* Yesterday - Worked as much as possible on Project 1, also did coding challenge.
+* Today - More Project 1, get as much done as possible.
+* Roadblocks - Limited resources on how to do Project 1.
