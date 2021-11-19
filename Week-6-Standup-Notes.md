@@ -70,3 +70,21 @@
 * Yesterday - Worked as much as possible on Project 1, also did coding challenge.
 * Today - More Project 1, get as much done as possible.
 * Roadblocks - Limited resources on how to do Project 1.
+
+## Friday 11/19/2021
+### Daniel Ferraro
+* Yesterday - Took Admin exam, failed. Worked more on Project 1.
+* Today - Finish Project 1.
+* Roadblocks - Distractions, not being able to figure out how Experience cloud works.
+### Jason Schley
+* Yesterday - Studied for Admin exam, tried to get Project 1 started properly.
+* Today - Keep studying and take Admin exam, spend the rest of the day on Project 1.
+* Roadblocks - Time constraints.
+### Kale Moore
+* Yesterday - Worked on the Sales and Service cloud portions of Project 1. Mostly done.
+* Today - Finish as much of Project 1 as I can before the deadline.
+* Roadblocks - Time constraints. I've got a dental appointment taking a chunk of my time.
+### Shayan Parvizi
+* Yesterday - Worked on Project 1, did the Service cloud portion.
+* Today - Set up Sales cloud for Project 1, finish up as much of the rest as possible.
+* Roadblocks - Putting it all together so that it works.
