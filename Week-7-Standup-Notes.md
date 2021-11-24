@@ -19,9 +19,9 @@
 
 ## Wednesday 11/24/2021
 ### Daniel Ferraro
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Class material, review last weeks notes in preparation for 1on1
+* Today - Continue reviewing for 1on1, trailhead badges, prep for platform presentation, class material
+* Roadblocks - Distractions
 ### Jason Schley
 * Yesterday - Paying attention to class, and trailhead badges.
 * Today - One on ones, paying attention to class and more trailhead badges.
