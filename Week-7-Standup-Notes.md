@@ -27,9 +27,9 @@
 * Today - One on ones, paying attention to class and more trailhead badges.
 * Roadblocks - Missing small details such as conflict between instructions and reality, and package.xml
 ### Shayan Parvizi
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Prepared for 1 on 1
+* Today - Plan for Platform event presentation (December 3rd) 
+* Roadblocks - None
 ### Manuel Guzman
 * Yesterday - Study for 1on1
 * Today - Organize the presentational style and assign questions for each team member. Create a google doc slide and provide editor permission to the whole team.
