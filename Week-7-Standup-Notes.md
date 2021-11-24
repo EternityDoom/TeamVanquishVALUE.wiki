@@ -16,3 +16,21 @@
 * Yesterday - Did all possible for Project 1.
 * Today - Prepare for and take quizzes, present Project 1.
 * Roadblocks - Figuring out requirements.
+
+## Wednesday 11/24/2021
+### Daniel Ferraro
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Jason Schley
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Shayan Parvizi
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Manuel Guzman
+* Yesterday - Study for 1on1
+* Today - Organize the presentational style and assign questions for each team member. Create a google doc slide and provide editor permission to the whole team.
+* Roadblocks - None.
