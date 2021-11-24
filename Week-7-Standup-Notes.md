@@ -23,9 +23,9 @@
 * Today - 
 * Roadblocks -
 ### Jason Schley
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Paying attention to class, and trailhead badges.
+* Today - One on ones, paying attention to class and more trailhead badges.
+* Roadblocks - Missing small details such as conflict between instructions and reality, and package.xml
 ### Shayan Parvizi
 * Yesterday -
 * Today - 
