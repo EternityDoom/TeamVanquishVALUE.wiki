@@ -10,6 +10,6 @@ Week 8 Standup Notes
 * Today - 
 * Roadblocks - 
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Worked on some badges, went over Platform Events
+* Today - Finish going over Platform events, answer assigned questions
+* Roadblocks - Github problems
