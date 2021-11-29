@@ -1,1 +1,1 @@
-Monday, Nov 29, 2021
+Week 8 Standup Notes
