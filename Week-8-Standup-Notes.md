@@ -6,9 +6,9 @@ Week 8 Standup Notes
 * Today - Quizzes, finish reworking Project 1, Trailhead Badges
 * Roadblocks - Figuring it all out
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Worked on badges, and Superbadge for security
+* Today - Quizzes, automation Superbadge
+* Roadblocks - getting stuck on something simple because missing a single detail, like we had with github.
 ### Shayan Parvizi
 * Yesterday - Worked on some badges, went over Platform Events
 * Today - Finish going over Platform events, answer assigned questions
