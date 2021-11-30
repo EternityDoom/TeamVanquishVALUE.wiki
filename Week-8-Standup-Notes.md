@@ -16,9 +16,9 @@ Week 8 Standup Notes
 
 ## Tuesdday 11/30/2021
 ### Daniel Ferraro
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Completed quizzes, finishes and presented Project 1 rework
+* Today - Create answers for platform presentation questions, coding challenge, class materials
+* Roadblocks - Distractions
 ### Jason Schley
 * Yesterday - Worked on badges, superbadges, studied for QA
 * Today - prepare for presentation by doing badges, work on coding challenge
