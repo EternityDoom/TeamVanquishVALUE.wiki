@@ -13,6 +13,7 @@ Week 8 Standup Notes
 * Yesterday - Worked on some badges, went over Platform Events
 * Today - Finish going over Platform events, answer assigned questions
 * Roadblocks - Github problems
+
 ## Tuesdday 11/30/2021
 ### Daniel Ferraro
 * Yesterday -
@@ -27,6 +28,6 @@ Week 8 Standup Notes
 * Today - 
 * Roadblocks -
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Studied for QA and organized Event presentation.
+* Today - Finish answering event presentation and organizing the presentation.
+* Roadblocks - Time since I got home around 6 pm yesterday so my time in the day was limited.
