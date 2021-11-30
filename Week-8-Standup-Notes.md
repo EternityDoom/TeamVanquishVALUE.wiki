@@ -20,9 +20,9 @@ Week 8 Standup Notes
 * Today - 
 * Roadblocks -
 ### Jason Schley
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Worked on badges, superbadges, studied for QA
+* Today - prepare for presentation by doing badges, work on coding challenge
+* Roadblocks - running out of time, some of those badges took a long time.
 ### Shayan Parvizi
 * Yesterday -
 * Today - 
