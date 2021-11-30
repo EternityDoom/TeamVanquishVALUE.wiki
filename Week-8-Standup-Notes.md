@@ -13,3 +13,20 @@ Week 8 Standup Notes
 * Yesterday - Worked on some badges, went over Platform Events
 * Today - Finish going over Platform events, answer assigned questions
 * Roadblocks - Github problems
+## Tuesdday 11/30/2021
+### Daniel Ferraro
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Jason Schley
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Shayan Parvizi
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Manuel Guzman
+* Yesterday -
+* Today - 
+* Roadblocks -
