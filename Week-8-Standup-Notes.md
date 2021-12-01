@@ -42,9 +42,9 @@ Week 8 Standup Notes
 * Today - Finish up coding challenge, class materials
 * Roadblocks - finding solution to trailhead problem
 ### Shayan Parvizi
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Worked on coding challenge, answered presentation questions
+* Today - Finish coding challenge
+* Roadblocks - None
 ### Manuel Guzman
 * Yesterday - 
 * Today - 
