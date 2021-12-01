@@ -46,6 +46,6 @@ Week 8 Standup Notes
 * Today - Finish coding challenge, prepare for platform event presentation
 * Roadblocks - Schema namespace is very problematic
 ### Manuel Guzman
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - I worked on coding challenge and read some documentation related to it. I finish 2 of the methods in the coding challenge
+* Today - Today I will finish the last part.
+* Roadblocks - I was confused about the parameters I needed to pass in one of the methods but I realized I didnt have to do that.
