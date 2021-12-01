@@ -14,9 +14,9 @@ Week 8 Standup Notes
 * Today - Finish going over Platform events, answer assigned questions
 * Roadblocks - Github problems
 
-## Tuesdday 11/30/2021
+## Tuesday 11/30/2021
 ### Daniel Ferraro
-* Yesterday - Completed quizzes, finishes and presented Project 1 rework
+* Yesterday - Completed quizzes, finished and presented Project 1 rework
 * Today - Create answers for platform presentation questions, coding challenge, class materials
 * Roadblocks - Distractions
 ### Jason Schley
@@ -31,3 +31,21 @@ Week 8 Standup Notes
 * Yesterday - Studied for QA and organized Event presentation.
 * Today - Finish answering event presentation and organizing the presentation.
 * Roadblocks - Time since I got home around 6 pm yesterday so my time in the day was limited.
+
+## Wednesday 12/1/2021
+### Daniel Ferraro
+* Yesterday - Finished research for platform presentation questions, finished two/thirds of coding challenge
+* Today - Finish last part of coding challenge, Insert platform presentation question answers into team document, class materials
+* Roadblocks - Distractions
+### Jason Schley
+* Yesterday - 
+* Today - 
+* Roadblocks - 
+### Shayan Parvizi
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Manuel Guzman
+* Yesterday - 
+* Today - 
+* Roadblocks - 
