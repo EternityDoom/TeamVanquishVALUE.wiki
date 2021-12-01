@@ -38,9 +38,9 @@ Week 8 Standup Notes
 * Today - Finish last part of coding challenge, Insert platform presentation question answers into team document, class materials
 * Roadblocks - Distractions
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday -  Coding challenge, research for presentation, got stuck on trailhead.
+* Today - Finish up coding challenge, class materials
+* Roadblocks - finding solution to trailhead problem
 ### Shayan Parvizi
 * Yesterday -
 * Today - 
