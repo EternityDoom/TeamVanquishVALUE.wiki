@@ -24,9 +24,9 @@ Week 8 Standup Notes
 * Today - prepare for presentation by doing badges, work on coding challenge
 * Roadblocks - running out of time, some of those badges took a long time.
 ### Shayan Parvizi
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Worked on coding challenge, answered Presentation questions
+* Today - Work on coding challenge
+* Roadblocks - None
 ### Manuel Guzman
 * Yesterday - Studied for QA and organized Event presentation.
 * Today - Finish answering event presentation and organizing the presentation.
@@ -42,9 +42,9 @@ Week 8 Standup Notes
 * Today - Finish up coding challenge, class materials
 * Roadblocks - finding solution to trailhead problem
 ### Shayan Parvizi
-* Yesterday - Worked on coding challenge, answered presentation questions
-* Today - Finish coding challenge
-* Roadblocks - None
+* Yesterday - Worked on coding challenge
+* Today - Finish coding challenge, prepare for platform event presentation
+* Roadblocks - Schema namespace is very problematic
 ### Manuel Guzman
 * Yesterday - 
 * Today - 
