@@ -48,6 +48,7 @@
 * Yesterday - I worked on coding challenge and read some documentation related to it. I finish 2 of the methods in the coding challenge
 * Today - Today I will finish the last part.
 * Roadblocks - I was confused about the parameters I needed to pass in one of the methods but I realized I didnt have to do that.
+
 ##Thursday 12/2/2021
 ### Daniel Ferraro
 * Yesterday -
