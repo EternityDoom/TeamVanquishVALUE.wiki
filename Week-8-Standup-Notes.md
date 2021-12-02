@@ -51,9 +51,9 @@
 
 ## Thursday 12/2/2021
 ### Daniel Ferraro
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Submitted coding challenge, Completed assigned portion of slides being presented on Friday.
+* Today - Create notes to aid in Friday's presentation, class materials, trailhead badges(time permitting)
+* Roadblocks - Words
 ### Jason Schley
 * Yesterday -
 * Today - 
