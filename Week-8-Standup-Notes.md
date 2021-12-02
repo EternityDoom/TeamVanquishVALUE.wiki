@@ -63,6 +63,6 @@
 * Today - 
 * Roadblocks -
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday -I submitted my coding challenge and built the slides for platform event presentation.
+* Today - I will build a script and do a team practice for tomorrow's presentation.
+* Roadblocks - None
