@@ -55,9 +55,9 @@
 * Today - Create notes to aid in Friday's presentation, class materials, trailhead badges(time permitting)
 * Roadblocks - Words
 ### Jason Schley
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Coding challenge, badges, created slide for presentation
+* Today - badges, finish script and practice it for presentation
+* Roadblocks - speaking
 ### Shayan Parvizi
 * Yesterday -
 * Today - 
