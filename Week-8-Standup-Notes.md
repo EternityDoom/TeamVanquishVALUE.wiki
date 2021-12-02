@@ -49,7 +49,7 @@
 * Today - Today I will finish the last part.
 * Roadblocks - I was confused about the parameters I needed to pass in one of the methods but I realized I didnt have to do that.
 
-##Thursday 12/2/2021
+## Thursday 12/2/2021
 ### Daniel Ferraro
 * Yesterday -
 * Today - 
