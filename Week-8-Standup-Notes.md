@@ -81,6 +81,6 @@
 * Today - 
 * Roadblocks -
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday -Yesterday finished organizing the presentation slides and presentation team practice
+* Today - Present platform event. Start Project 2
+* Roadblocks - Project 2 seems difficult and may need to read more documentation and material
