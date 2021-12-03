@@ -67,7 +67,7 @@
 * Today - I will build a script and do a team practice for tomorrow's presentation.
 * Roadblocks - None
 
-## Thursday 12/3/2021
+## Friday 12/3/2021
 ### Daniel Ferraro
 * Yesterday - 
 * Today - 
