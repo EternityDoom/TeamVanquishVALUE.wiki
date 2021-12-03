@@ -73,9 +73,9 @@
 * Today - 
 * Roadblocks - 
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Badges, class materials, prep for presentations
+* Today - Presentation, badges, class materials
+* Roadblocks - realizing no matter how much i get done there is always more then i can get done
 ### Shayan Parvizi
 * Yesterday -
 * Today - 
