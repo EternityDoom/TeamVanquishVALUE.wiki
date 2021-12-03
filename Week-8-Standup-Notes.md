@@ -59,9 +59,9 @@
 * Today - badges, finish script and practice it for presentation
 * Roadblocks - speaking
 ### Shayan Parvizi
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Submitted coding challenge, create slides for presentation
+* Today - Prepare for presentation
+* Roadblocks - None
 ### Manuel Guzman
 * Yesterday -I submitted my coding challenge and built the slides for platform event presentation.
 * Today - I will build a script and do a team practice for tomorrow's presentation.
@@ -77,9 +77,9 @@
 * Today - Presentation, badges, class materials
 * Roadblocks - realizing no matter how much i get done there is always more then i can get done
 ### Shayan Parvizi
-* Yesterday -
-* Today - 
-* Roadblocks -
+* Yesterday - Created presentation slides, prepared for presentation
+* Today - Presentation, go over week material
+* Roadblocks - None
 ### Manuel Guzman
 * Yesterday -Yesterday finished organizing the presentation slides and presentation team practice
 * Today - Present platform event. Start Project 2
