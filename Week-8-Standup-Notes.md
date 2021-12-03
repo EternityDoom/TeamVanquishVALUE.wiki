@@ -69,9 +69,9 @@
 
 ## Friday 12/3/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Completed notes for presentation, Class materials, Trailhead
+* Today - Presentation, Class material, Trailhead badges, PD1 study materials, Project 2
+* Roadblocks - Organization, coordination, and distractions
 ### Jason Schley
 * Yesterday - Badges, class materials, prep for presentations
 * Today - Presentation, badges, class materials
