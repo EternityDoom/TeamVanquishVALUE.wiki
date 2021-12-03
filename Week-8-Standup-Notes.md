@@ -66,3 +66,21 @@
 * Yesterday -I submitted my coding challenge and built the slides for platform event presentation.
 * Today - I will build a script and do a team practice for tomorrow's presentation.
 * Roadblocks - None
+
+## Thursday 12/3/2021
+### Daniel Ferraro
+* Yesterday - 
+* Today - 
+* Roadblocks - 
+### Jason Schley
+* Yesterday - 
+* Today - 
+* Roadblocks - 
+### Shayan Parvizi
+* Yesterday -
+* Today - 
+* Roadblocks -
+### Manuel Guzman
+* Yesterday -
+* Today - 
+* Roadblocks - 
