@@ -9,9 +9,9 @@
 * Today - Quizzes and one-on-ones and bugs in code, oh my.
 * Roadblocks - Trying to get aura component to be visible.
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Started putting together project 2 requirements
+* Today - Review aura components material, work on project
+* Roadblocks - figure out how to package
 ### Manuel Guzman
 * Yesterday -
 * Today - 
