@@ -5,9 +5,9 @@
 * Today - 
 * Roadblocks - 
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - We finally got able to download packages
+* Today - Quizzes and one-on-ones and bugs in code, oh my.
+* Roadblocks - Trying to get aura component to be visible.
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
