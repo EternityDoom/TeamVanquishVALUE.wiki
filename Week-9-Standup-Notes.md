@@ -1,9 +1,9 @@
 # Week 9 Standup Notes
 ## Monday 12/06/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Review project 2 requirements, make plan to meet project 2 requirement, review last weeks notes
+* Today - Quiz, review notes before 1v1, continue working on project 2 requirements
+* Roadblocks - Distractions, any possible difficulties with meeting project 2 requirements
 ### Jason Schley
 * Yesterday - We finally got able to download packages
 * Today - Quizzes and one-on-ones and bugs in code, oh my.
