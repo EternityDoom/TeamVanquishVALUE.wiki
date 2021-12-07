@@ -22,9 +22,9 @@
 * Today - Continue review of last weeks notes, continue working on Project 2
 * Roadblocks - Frustration with working on Project 2
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Quiz's, created components for project 2, created objects, and database
+* Today - one-on-ones and QC, look through other components to make one for others
+* Roadblocks - frustration and time.
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
