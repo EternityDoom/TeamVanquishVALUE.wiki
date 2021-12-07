@@ -18,9 +18,9 @@
 * Roadblocks - 
 ## Tuesday 12/07/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Completed the Quiz, worked on Project 2, Reviewed notes from last week
+* Today - Continue review of last weeks notes, continue working on Project 2
+* Roadblocks - Frustration with working on Project 2
 ### Jason Schley
 * Yesterday - 
 * Today - 
