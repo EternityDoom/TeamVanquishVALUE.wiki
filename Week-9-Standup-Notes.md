@@ -13,9 +13,9 @@
 * Today - Review aura components material, work on project
 * Roadblocks - figure out how to package
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday - Finally was able to download and use the jasons packages 
+* Today - Implement the packages code into mine 
+* Roadblocks - Figure out how to package 
 ## Tuesday 12/07/2021
 ### Daniel Ferraro
 * Yesterday - Completed the Quiz, worked on Project 2, Reviewed notes from last week
@@ -30,9 +30,9 @@
 * Today - 
 * Roadblocks - 
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday -Was able to implement jasons objects into my code and org
+* Today - Decide on the use case I want my lwc and aura components to have
+* Roadblocks - Aura component creation.
 ## Wednesday 12/08/2021
 ### Daniel Ferraro
 * Yesterday - 
