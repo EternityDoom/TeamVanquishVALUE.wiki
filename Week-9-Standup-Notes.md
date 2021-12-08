@@ -39,9 +39,9 @@
 * Today - Work on other project 2 requirements, 1v1, class material
 * Roadblocks - My hate and discontent for markup languages
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - trying to figure out why my aura component isnt doing what i tell it to
+* Today - making my project 2 aura component 
+* Roadblocks - getting aura to work, as its always bugged.
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
