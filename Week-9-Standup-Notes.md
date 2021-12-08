@@ -26,9 +26,9 @@
 * Today - one-on-ones and QC, look through other components to make one for others
 * Roadblocks - frustration and time.
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Worked Project 2, studied for QC
+* Today - Work on Project 2, QC, Visualforce material
+* Roadblocks - None 
 ### Manuel Guzman
 * Yesterday -Was able to implement jasons objects into my code and org
 * Today - Decide on the use case I want my lwc and aura components to have
@@ -43,9 +43,9 @@
 * Today - making my project 2 aura component 
 * Roadblocks - getting aura to work, as its always bugged.
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Went over Visualforce material, pushed package to github
+* Today - Work on Aura components and Apex Controller for project 2
+* Roadblocks - None, yet.
 ### Manuel Guzman
 * Yesterday -
 * Today - 
