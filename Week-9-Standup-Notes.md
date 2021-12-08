@@ -35,9 +35,9 @@
 * Roadblocks - Aura component creation.
 ## Wednesday 12/08/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Uploaded my LWC for project 2 into the github repo, got through the weekly QC and class material for the day.
+* Today - Work on other project 2 requirements, 1v1, class material
+* Roadblocks - My hate and discontent for markup languages
 ### Jason Schley
 * Yesterday - 
 * Today - 
