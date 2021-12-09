@@ -52,9 +52,9 @@
 * Roadblocks - 
 ## Thursday 12/09/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Trailhead badges, project 2 work, class material
+* Today - Project 2 work, class material
+* Roadblocks - Aura components
 ### Jason Schley
 * Yesterday - 
 * Today - 
