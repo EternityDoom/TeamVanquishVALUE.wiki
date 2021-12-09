@@ -56,9 +56,9 @@
 * Today - Project 2 work, class material
 * Roadblocks - Aura components
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Trying to do the impossible with my project 2
+* Today - being told its impossible, so have to find a new route
+* Roadblocks - trying to do more impossible
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
