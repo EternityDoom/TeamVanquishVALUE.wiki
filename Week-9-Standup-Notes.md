@@ -73,9 +73,9 @@
 * Today - Complete rest of project 2
 * Roadblocks - project 2
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Got components all working
+* Today - Finish off packages and update database for project 2
+* Roadblocks - missing a step somewhere.
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
