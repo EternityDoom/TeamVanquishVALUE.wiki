@@ -47,9 +47,9 @@
 * Today - Work on Aura components and Apex Controller for project 2
 * Roadblocks - None, yet.
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday - After thinking for a while I was able to think of an use case for my LWC and aura component.
+* Today - I will implement those uses cases
+* Roadblocks - Dont understand aura that much so I will refern back to the notes and recorded classes.
 ## Thursday 12/09/2021
 ### Daniel Ferraro
 * Yesterday - Trailhead badges, project 2 work, class material
@@ -64,9 +64,9 @@
 * Today - 
 * Roadblocks - 
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday - I finished creating my aura component that interacts with Jason's Lwc and conditionally renders it.
+* Today - I will probably try to get the test classes done since it has been a huge roadblock for me.
+* Roadblocks - Test classes I dont understand them.
 ## Friday 12/10/2021
 ### Daniel Ferraro
 * Yesterday - Finished Aura component for project 2, class material
@@ -81,6 +81,6 @@
 * Today - 
 * Roadblocks - 
 ### Manuel Guzman
-* Yesterday -
-* Today - 
-* Roadblocks - 
+* Yesterday - I finished creating my unlocked packages and successfully uploaded them to an org. 
+* Today - I will probably try to get the test classes done since it has been a huge roadblock for me.
+* Roadblocks - Test Classes
