@@ -69,9 +69,9 @@
 * Roadblocks - 
 ## Friday 12/10/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Finished Aura component for project 2, class material
+* Today - Complete rest of project 2
+* Roadblocks - project 2
 ### Jason Schley
 * Yesterday - 
 * Today - 
