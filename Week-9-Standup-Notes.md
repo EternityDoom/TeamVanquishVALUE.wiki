@@ -60,9 +60,9 @@
 * Today - being told its impossible, so have to find a new route
 * Roadblocks - trying to do more impossible
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Project 2
+* Today - More Project 2
+* Roadblocks - Project 2
 ### Manuel Guzman
 * Yesterday - I finished creating my aura component that interacts with Jason's Lwc and conditionally renders it.
 * Today - I will probably try to get the test classes done since it has been a huge roadblock for me.
@@ -77,9 +77,9 @@
 * Today - Finish off packages and update database for project 2
 * Roadblocks - missing a step somewhere.
 ### Shayan Parvizi
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Finished up most of project
+* Today - Work on finalizing parts
+* Roadblocks - too many
 ### Manuel Guzman
 * Yesterday - I finished creating my unlocked packages and successfully uploaded them to an org. 
 * Today - I will probably try to get the test classes done since it has been a huge roadblock for me.
