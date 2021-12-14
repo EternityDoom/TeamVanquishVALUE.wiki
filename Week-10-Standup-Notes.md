@@ -5,9 +5,9 @@
 * Today - Prepare for presentation, Quiz
 * Roadblocks - Stage fright
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Working on presentation setup.
+* Today - Presentation and quiz and 1on1 study
+* Roadblocks - finding info on multipackage setup too late to use
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
