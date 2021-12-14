@@ -18,9 +18,9 @@
 * Roadblocks - 
 ## Tuesday 12/14/2021
 ### Daniel Ferraro
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - Project 2 presentation, PD1 practice exam
+* Today - Prepare for QC and 1v1, trailhead badges, any class content
+* Roadblocks - Brain freeze
 ### Jason Schley
 * Yesterday - practice for pd1 test
 * Today - pd1 practice with trailhead badges and class
