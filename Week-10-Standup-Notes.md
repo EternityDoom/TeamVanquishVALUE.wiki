@@ -22,9 +22,9 @@
 * Today - 
 * Roadblocks - 
 ### Jason Schley
-* Yesterday - 
-* Today - 
-* Roadblocks - 
+* Yesterday - practice for pd1 test
+* Today - pd1 practice with trailhead badges and class
+* Roadblocks - study study study
 ### Shayan Parvizi
 * Yesterday - 
 * Today - 
